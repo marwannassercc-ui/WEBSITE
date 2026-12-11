@@ -1,0 +1,23 @@
+ELZINY FROZEN — TEAM INFORMATION
+
+1) الاسم بالعربي: منير محمود (الاسم كما تم إرساله)
+   Name in English: Monir Mahmoud
+   ID: 512498078
+   Responsibility: Home Page (index.html) and Products Page (products.html)
+
+2) الاسم بالعربي: مروان ناصر (الاسم كما تم إرساله)
+   Name in English: Marwan Nasser
+   ID: 512498079
+   Responsibility: Sign In Page (login.html) and Sign Up Page (signup.html)
+
+3) الاسم بالعربي: علي محمد (الاسم كما تم إرساله)
+   Name in English: Ali Mohamed
+   ID: 512496675
+   Responsibility: My Cart Page (cart.html) and My Profile Page (profile.html)
+
+4) الاسم بالعربي: زياد عوض (الاسم كما تم إرساله)
+   Name in English: ZIAD AWAD
+   ID: 512496445
+   Responsibility: Shared Navigation Bar and Footer, shared styling (style.css), JavaScript integration (script.js), and project integration.
+
+Note: Full third names were not provided; the Arabic names above are written from the names supplied by the team.
